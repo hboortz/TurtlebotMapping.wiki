@@ -6,9 +6,9 @@ First, the basic system must be launched. This will start the backend and begin 
 Keyboard teleop which can be used for moving the TurtleBot around in order to collect map data can be started with:  
 `roslaunch turtlebot_teleop keyboard.launch`  
 
-Kinect data:  
+####Kinect data:  
 `roslaunch openni_launch openni.launch`  
 
-Gmapping demo:  
+####Gmapping demo:  
 `roslaunch turtlebot_navigation gmapping_demo.launch`  
 `roslaunch turtlebot_rviz_launchers view_navigation.launch`  
