@@ -10,5 +10,7 @@ Keyboard teleop which can be used for moving the TurtleBot around in order to co
 `roslaunch openni_launch openni.launch`  
 
 ####Gmapping demo:  
+The collection of map data can be run with:  
 `roslaunch turtlebot_navigation gmapping_demo.launch`  
+In order to view the map generation in realtime, launch rviz:  
 `roslaunch turtlebot_rviz_launchers view_navigation.launch`  
