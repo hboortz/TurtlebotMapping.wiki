@@ -1,4 +1,8 @@
-`roslaunch turtlebot_bringup minimal.launch`  
+###Starting the TurtleBot
+First, the basic system must be launched. This will start the backend and begin publishing data to the relevant topics: 
+`roslaunch turtlebot_bringup minimal.launch`
+
+####Keyboard teleop, which can be used for moving the TurtleBot around in order to collect map data can be started with:  
 `roslaunch turtlebot_teleop keyboard.launch`  
 
 Kinect data:  
