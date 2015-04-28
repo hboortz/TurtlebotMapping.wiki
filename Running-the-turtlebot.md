@@ -7,6 +7,7 @@ Keyboard teleop which can be used for moving the TurtleBot around in order to co
 `roslaunch turtlebot_teleop keyboard.launch`  
 
 ####Kinect data:  
+In order to start just the Kinect data, launch the OpenNI drivers.  
 `roslaunch openni_launch openni.launch`  
 
 ####Gmapping demo:  
